@@ -1,0 +1,19 @@
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; style-src 'self'; connect-src 'self' https://kypmbldaskxpvwfuswin.supabase.co; img-src 'self' data: blob: https:; font-src 'self'; object-src 'none'; base-uri 'none'; frame-ancestors 'none'; frame-src 'none'; form-action 'self'; worker-src 'self'; manifest-src 'self'
+  Strict-Transport-Security: max-age=31536000; includeSubDomains; preload
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: DENY
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: camera=(), microphone=(), geolocation=(), payment=(), usb=()
+  Cross-Origin-Opener-Policy: same-origin-allow-popups
+/admin.html
+  X-Robots-Tag: noindex, nofollow, noarchive
+  Cache-Control: no-store, private
+/rs-admin-7k92x/*
+  X-Robots-Tag: noindex, nofollow, noarchive
+/sw.js
+  Cache-Control: no-cache, no-store, must-revalidate
+/assets/catalog.json
+  Cache-Control: public, max-age=60, must-revalidate
+/assets/fonts/*
+  Cache-Control: public, max-age=2592000

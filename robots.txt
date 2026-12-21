@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /admin.html
+Disallow: /rs-admin-7k92x/
+Disallow: /bot/
+Disallow: /bookmarks
+Disallow: /search
+Disallow: /.netlify/functions/social
+Sitemap: https://xyz-govt-jobs-portal.netlify.app/sitemap.xml

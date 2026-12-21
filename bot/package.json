@@ -1,0 +1,5 @@
+{
+ "name":"xyz-govt-jobs-cmd","version":"2.0.0","private":true,"description":"Public notifications feed collector for XYZ GOVT JOBS PORTAL",
+ "engines":{"node":">=20.19.0"},"scripts":{"start":"node bot.js","publish":"node bot.js --publish","test":"node --test ../tests/bot.test.cjs"},
+ "dependencies":{"cheerio":"1.0.0","playwright":"^1.55.0","robots-parser":"^3.0.1"}
+}

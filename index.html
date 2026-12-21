@@ -1,0 +1,392 @@
+<!doctype html>
+<html lang="en-IN" data-theme="dark">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#070B14"><meta name="color-scheme" content="dark light">
+<!--SEO-->
+<title>XYZ GOVT JOBS PORTAL — Latest government jobs across India</title>
+<meta name="description" content="Explore government job notifications across India. Compare vacancies, check your eligibility, track applications and find admit cards, results and exam resources.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:site_name" content="XYZ GOVT JOBS PORTAL"><meta property="og:title" content="XYZ GOVT JOBS PORTAL"><meta property="og:type" content="website"><meta property="og:description" content="Government jobs, exam dates and results across India."><meta property="og:image" content="/assets/share.png"><meta property="og:url" content="/">
+<meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="/">
+<script id="structured" type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"XYZ GOVT JOBS PORTAL"}</script>
+<!--/SEO-->
+<link rel="icon" href="/assets/emblem.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="/assets/icon-192.png"><link rel="manifest" href="/manifest.json">
+<link rel="preload" href="/assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/plus-jakarta-sans.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/js/theme.js?v=1797834399467"></script><link rel="stylesheet" href="/css/style.css?v=1797834399467">
+<script defer src="/js/config.js?v=1797834399467"></script><script defer src="/js/core.js?v=1797834399467"></script><script defer src="/js/db.js?v=1797834399467"></script>
+<script defer src="/js/icons.js?v=1797834399467"></script><script defer src="/js/ui.js?v=1797834399467"></script><script defer src="/js/profile.js?v=1797834399467"></script>
+<script defer src="/js/tools.js?v=1797834399467"></script><script defer src="/js/pages.js?v=1797834399467"></script><script defer src="/js/detail.js?v=1797834399467"></script>
+<script defer src="/js/router.js?v=1797834399467"></script><script defer src="/js/boot.js?v=1797834399467"></script>
+
+<style id="xyz-mega-font">
+/* === BALANCED BIG FONT (DESKTOP + CLEAN MOBILE HOME) V4 === */
+:root, html { font-size: 18.5px !important; }
+body { font-size: 17.5px !important; line-height: 1.72 !important; overflow-x: hidden !important; }
+
+/* Headings & Job Titles */
+h1, .detail-hero h1, .detail-main h1 { font-size: clamp(23px, 2.8vw, 32px) !important; line-height: 1.32 !important; }
+h2, .panel h2 { font-size: clamp(19px, 2vw, 23px) !important; line-height: 1.35 !important; }
+h3 { font-size: 19px !important; }
+
+/* Reading Content (Articles, Overview, Tables, Steps, FAQs) */
+.para, .overview p, .flowchart li, .event-extra, .detail-columns li, .detail-columns td, .detail-columns th, summary b {
+  font-size: 18px !important;
+  line-height: 1.75 !important;
+}
+
+/* Keep Header, Nav, Pills, Badges & Mobile Bottom Bar Compact so Homepage NEVER breaks */
+header, nav, .nav-row, .mobile-nav, .bottom-nav, .dock-inner { max-width: 100vw !important; }
+nav a, .btn, button, input, select { font-size: 15.5px !important; }
+.chip, .pill, .mini-meta, .crumb, small, .small { font-size: 13.5px !important; }
+
+/* === MOBILE PERFECT FIT (Phones <= 768px) === */
+@media (max-width: 768px) {
+  :root, html { font-size: 16px !important; }
+  body { font-size: 16px !important; line-height: 1.65 !important; }
+  h1, .detail-hero h1, .detail-main h1 { font-size: 21px !important; line-height: 1.32 !important; }
+  h2, .panel h2 { font-size: 18px !important; }
+  h3 { font-size: 16.5px !important; }
+
+  /* Keep reading text & job titles comfortably large on mobile without breaking grid */
+  .para, .overview p, .flowchart li, .event-extra, .detail-columns li, summary b {
+    font-size: 16.5px !important;
+    line-height: 1.7 !important;
+  }
+  table td, table th {
+    font-size: 14.5px !important;
+    padding: 9px 10px !important;
+  }
+
+  /* Compact Nav, State Strip, Chips & Bottom Bar on Mobile */
+  nav a, .pill, .chip { font-size: 13px !important; white-space: nowrap !important; }
+  .btn, button, input, select { font-size: 14.5px !important; }
+  .mobile-nav a, .bottom-nav a, .mobile-bar a { font-size: 11.5px !important; }
+  .detail-stats strong, .detail-stats b { font-size: 17px !important; }
+}
+
+/* === FIX HERO SEARCH BUTTON & SR-ONLY LEAK === */
+.sr-only, .visually-hidden, button .sr-only, a .sr-only {
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
+  font-size: 0 !important;
+}
+/* Ensure icon-only submit/action buttons never wrap hidden text vertically */
+form button[type="submit"]:has(svg), .ib {
+  white-space: nowrap !important;
+  overflow: hidden !important;
+}
+@media (max-width: 768px) {
+  .hero h1, section h1 { letter-spacing: -0.02em !important; }
+  form input[type="search"], form input[type="text"] { min-width: 0 !important; font-size: 15px !important; }
+}
+
+
+/* === EXACT HERO SEARCH BAR MOBILE FIX === */
+form[role="search"] button, .hero-search button, .search-box button, .search-bar button {
+  font-size: 0 !important;
+  line-height: 0 !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+}
+form[role="search"] button svg, .hero-search button svg, .search-box button svg, .search-bar button svg {
+  width: 20px !important;
+  height: 20px !important;
+}
+
+
+/* === FIX BROKEN WORDS IN TABLES ON MOBILE & DESKTOP === */
+.table-wrap, .panel:has(table) {
+  overflow-x: auto !important;
+  -webkit-overflow-scrolling: touch !important;
+}
+table {
+  width: 100% !important;
+  border-collapse: collapse !important;
+  table-layout: auto !important;
+}
+table th, table td {
+  word-break: normal !important;
+  overflow-wrap: normal !important;
+  hyphens: none !important;
+  vertical-align: top !important;
+}
+table th {
+  white-space: nowrap !important;
+}
+@media (max-width: 768px) {
+  table {
+    display: block !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch !important;
+  }
+  table thead, table tbody {
+    min-width: 540px !important;
+  }
+  table td:first-child {
+    min-width: 195px !important;
+  }
+  table td:nth-child(2) {
+    white-space: nowrap !important;
+    min-width: 65px !important;
+  }
+  table td:nth-child(3) {
+    min-width: 135px !important;
+  }
+  table td:nth-child(4) {
+    min-width: 145px !important;
+  }
+}
+
+
+
+/* === ZERO-SCROLL MOBILE CARDS & 100% FIT TABLES === */
+.table-wrap { width: 100% !important; overflow-x: visible !important; }
+.xyz-table { width: 100% !important; min-width: 0 !important; border-collapse: collapse !important; }
+.xyz-table th, .xyz-table td { word-break: normal !important; overflow-wrap: anywhere !important; hyphens: none !important; }
+
+@media (max-width: 768px) {
+  /* 2-Column tables (like Application Fees): fit 100% screen width cleanly */
+  .xyz-table.tbl-2col { display: table !important; width: 100% !important; min-width: 0 !important; table-layout: auto !important; }
+  .xyz-table.tbl-2col th, .xyz-table.tbl-2col td { padding: 11px 14px !important; font-size: 15.5px !important; white-space: normal !important; }
+  .xyz-table.tbl-2col th:last-child, .xyz-table.tbl-2col td:last-child { text-align: right !important; white-space: nowrap !important; font-weight: 700 !important; }
+
+  /* 3+ Column tables (like Vacancies & Qualifications): sleek vertical cards on mobile, ZERO side-scroll! */
+  .xyz-table.tbl-cards, .xyz-table.tbl-cards tbody { display: block !important; width: 100% !important; min-width: 0 !important; }
+  .xyz-table.tbl-cards thead { display: none !important; }
+  .xyz-table.tbl-cards tr {
+    display: block !important;
+    margin: 10px 12px !important;
+    padding: 12px 14px !important;
+    border-radius: 12px !important;
+    background: rgba(99, 102, 241, 0.06) !important;
+    border: 1px solid rgba(99, 102, 241, 0.22) !important;
+  }
+  .xyz-table.tbl-cards td {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 14px !important;
+    padding: 7px 0 !important;
+    border: 0 !important;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.12) !important;
+    font-size: 15px !important;
+    line-height: 1.5 !important;
+    text-align: right !important;
+    white-space: normal !important;
+  }
+  .xyz-table.tbl-cards td:last-child { border-bottom: 0 !important; }
+  .xyz-table.tbl-cards td:first-child {
+    display: block !important;
+    text-align: left !important;
+    font-size: 16.5px !important;
+    font-weight: 700 !important;
+    padding-bottom: 10px !important;
+    margin-bottom: 4px !important;
+    border-bottom: 1px solid rgba(99, 102, 241, 0.25) !important;
+  }
+  .xyz-table.tbl-cards td:first-child::before { display: none !important; }
+  .xyz-table.tbl-cards td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    opacity: 0.72;
+    text-align: left;
+    flex-shrink: 0;
+    font-size: 14px;
+  }
+}
+
+
+/* === PREMIUM STEP NUMBER BADGES & CLEAN VERTICAL FLOWCHART === */
+ol.flowchart {
+  display: flex !important;
+  flex-direction: column !important;
+  gap: 12px !important;
+  padding: 16px !important;
+  margin: 0 !important;
+  list-style: none !important;
+}
+ol.flowchart li {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 14px !important;
+  width: 100% !important;
+  padding: 14px 16px !important;
+  border-radius: 12px !important;
+  line-height: 1.65 !important;
+  position: relative !important;
+}
+/* Hide awkward side arrows when stacked vertically */
+ol.flowchart li::after, ol.flowchart li::before {
+  content: none !important;
+  display: none !important;
+}
+/* Crisp, non-shrinking glowing number pill */
+ol.flowchart li > span:first-child {
+  flex: 0 0 36px !important;
+  width: 36px !important;
+  height: 36px !important;
+  min-width: 36px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 10px !important;
+  background: linear-gradient(135deg, #6366f1, #06b6d4) !important;
+  color: #ffffff !important;
+  font-size: 15px !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.02em !important;
+  white-space: nowrap !important;
+  line-height: 1 !important;
+  box-shadow: 0 4px 12px rgba(99, 102, 241, 0.28) !important;
+  margin-top: 2px !important;
+}
+
+
+/* === UNIFIED SUB-TEXT, DATES & METRIC LIST SIZING (PC + MOBILE SAFE) === */
+/* 1. Overview Key-Value Rows (Location, Application mode, Eligibility) */
+.metric-list > div {
+  padding: 10px 0 !important;
+  align-items: baseline !important;
+}
+.metric-list div span {
+  font-size: 17px !important;
+  font-weight: 500 !important;
+}
+.metric-list div b {
+  font-size: 18px !important;
+  font-weight: 700 !important;
+}
+
+/* 2. Important Dates Timeline (Event title, Date value & Dropdown extra) */
+.timeline summary {
+  align-items: center !important;
+  gap: 12px !important;
+}
+.timeline summary b {
+  font-size: 18.5px !important;
+  font-weight: 700 !important;
+}
+.timeline summary > span:not(.event-dot) {
+  font-size: 17.5px !important;
+  font-weight: 700 !important;
+}
+.event-extra, .timeline .text-link {
+  font-size: 16.5px !important;
+}
+
+/* 3. Right Sidebar Helper Text, Sub-notes, Links & Dock Buttons */
+aside p, aside .dim, aside .small, .links-panel p, .join-panel p, .sub-text {
+  font-size: 16px !important;
+  line-height: 1.65 !important;
+}
+.links-panel .btn, .links-panel .text-link, .detail-dock .btn {
+  font-size: 16.5px !important;
+  font-weight: 600 !important;
+}
+.chip {
+  font-size: 14px !important;
+  padding: 4px 10px !important;
+}
+
+/* === MOBILE RESPONSIVE BALANCE (Phones <= 768px) === */
+@media (max-width: 768px) {
+  .metric-list > div {
+    display: flex !important;
+    justify-content: space-between !important;
+    gap: 12px !important;
+    flex-wrap: wrap !important;
+  }
+  .metric-list div span {
+    font-size: 15.5px !important;
+  }
+  .metric-list div b {
+    font-size: 16px !important;
+    text-align: right !important;
+  }
+  .timeline summary {
+    flex-wrap: wrap !important;
+    gap: 8px !important;
+  }
+  .timeline summary b {
+    font-size: 16.5px !important;
+  }
+  .timeline summary > span:not(.event-dot) {
+    font-size: 15.5px !important;
+    font-weight: 700 !important;
+  }
+  .event-extra, .timeline .text-link, aside p, aside .dim, aside .small, .links-panel p {
+    font-size: 15px !important;
+  }
+  .links-panel .btn, .detail-dock .btn {
+    font-size: 14.5px !important;
+  }
+  .chip {
+    font-size: 12.5px !important;
+  }
+}
+
+</style>
+<script>if('serviceWorker' in navigator){navigator.serviceWorker.getRegistrations().then(rs=>rs.forEach(r=>r.unregister()));if(window.caches)caches.keys().then(ks=>ks.forEach(k=>caches.delete(k)));}</script>
+<style id="xyz-mobile-cards">
+/* === FINAL PC TABLE + MOBILE NATIVE CARDS === */
+.xyz-mob-cards { display: none !important; }
+.xyz-desk-tbl { display: block !important; width: 100% !important; overflow-x: auto !important; }
+.xyz-two-col table { width: 100% !important; table-layout: auto !important; }
+
+@media (max-width: 768px) {
+  .xyz-desk-tbl { display: none !important; }
+  .xyz-mob-cards { display: flex !important; flex-direction: column !important; gap: 12px !important; padding: 10px 14px 14px !important; }
+  .xyz-mcard {
+    background: rgba(99, 102, 241, 0.08) !important;
+    border: 1px solid rgba(99, 102, 241, 0.28) !important;
+    border-radius: 12px !important;
+    padding: 12px 14px !important;
+  }
+  .xyz-mcard-hd {
+    font-size: 16.5px !important;
+    font-weight: 800 !important;
+    color: #38bdf8 !important;
+    padding-bottom: 9px !important;
+    margin-bottom: 6px !important;
+    border-bottom: 1px solid rgba(56, 189, 248, 0.25) !important;
+    line-height: 1.4 !important;
+  }
+  .xyz-mcard-row {
+    display: flex !important;
+    justify-content: space-between !important;
+    align-items: flex-start !important;
+    gap: 12px !important;
+    padding: 7px 0 !important;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.14) !important;
+    font-size: 15px !important;
+    line-height: 1.45 !important;
+  }
+  .xyz-mcard-row:last-child { border-bottom: 0 !important; padding-bottom: 2px !important; }
+  .xyz-mcard-lbl { color: #94a3b8 !important; font-weight: 600 !important; text-align: left !important; flex: 0 0 46% !important; }
+  .xyz-mcard-val { font-weight: 700 !important; text-align: right !important; flex: 1 !important; word-break: normal !important; overflow-wrap: break-word !important; }
+  .xyz-two-col table { display: table !important; width: 100% !important; }
+  .xyz-two-col th, .xyz-two-col td { display: table-cell !important; padding: 10px 12px !important; font-size: 15px !important; }
+  .xyz-two-col th:last-child, .xyz-two-col td:last-child { text-align: right !important; font-weight: 700 !important; }
+}
+</style>
+
+</head>
+<body>
+<a class="skip" href="#app">Skip to content</a>
+<header id="header"></header><div id="connection" role="status"></div>
+<main class="wrap" id="app" tabindex="-1"><div class="loading"><img width="60" height="66" alt="" src="/assets/emblem.svg">Loading notifications…</div></main>
+<noscript>Enable JavaScript to search, check eligibility and save your applications.</noscript>
+<footer id="footer"></footer><div id="utility"></div><nav id="bottom" aria-label="Mobile"></nav>
+<dialog id="modal" aria-labelledby="dialogTitle"></dialog><div id="toasts" aria-live="polite"></div>
+</body></html>

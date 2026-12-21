@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 104" width="96" height="104" role="img" aria-label="XYZ shield compass">
+ <defs>
+  <linearGradient id="a" x1="0" y1="1" x2="1" y2="0"><stop stop-color="#7146ff"/><stop offset=".38" stop-color="#6674ff"/><stop offset="1" stop-color="#22e9ff"/></linearGradient>
+  <linearGradient id="b" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#292066"/><stop offset=".56" stop-color="#101944"/><stop offset="1" stop-color="#066d9d"/></linearGradient>
+  <radialGradient id="c"><stop stop-color="#3ee1ff" stop-opacity=".68"/><stop offset="1" stop-color="#535df6" stop-opacity="0"/></radialGradient>
+ </defs>
+ <ellipse fill="url(#c)" cx="48" cy="50" rx="48" ry="50"/>
+ <path d="M48 3 91 20v26q0 33-43 55Q5 79 5 46V20Z" fill="url(#a)"/>
+ <path d="M48 10 85 25v21q0 28-37 48Q11 74 11 46V25Z" fill="url(#b)"/>
+ <path d="m48 15 12 20-12-6-12 6zM48 86 37 66l11 6 11-6z" fill="url(#a)"/>
+ <path d="m48 15 12 20-12-6ZM48 86 37 66l11 6Z" fill="#a6f8ff"/>
+ <path d="m19 39 13 22m-13 0 13-22m8 0 8 12 8-12m-8 12v10m16-22h13L64 61h13" fill="none" stroke="white" stroke-width="5.4" stroke-linecap="square" stroke-linejoin="bevel"/>
+</svg>
